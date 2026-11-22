@@ -1,6 +1,6 @@
 # DSP Load Logger
  
-"DSP Load Logger" _(DSP Load Logger.lua)_ is a Lua script for Ardour 9.10+ (and Harrison Mixbus) that will log DSP load (0-100%) about once per second in a .tsv file saved in whatever project folder belonging to the project it's being run it.
+"DSP Load Logger" _(DSP_Load_Logger.lua)_ is a Lua script for Ardour 9.10+ (and Harrison Mixbus) that will log DSP load (0-100%) about once per second in a .tsv file saved in whatever project folder belonging to the project it's being run it.
 
 This script is very convenient to reliably and accurately compare different systems (e.g. different CPUs) and their ability to handle certain project loads.
 
@@ -24,19 +24,19 @@ Simply [download the script](https://github.com/GhostsonAcid/DSP_Load_Logger_Git
 ### GNU/Linux:
 
 1. Navigate to the $HOME/.config/ardour9/scripts folder.
-2. Place AudioClipboard.lua in that scripts folder.
+2. Place DSP_Load_Logger.lua in that scripts folder.
 3. _(continues below...)_
 
 ### macOS/Mac OS X:
 
 1. Open a Finder window, press cmd-shift-G, and type-in: ~/Library/Preferences/Ardour9/scripts/
-2. Place AudioClipboard.lua in that scripts folder.
+2. Place DSP_Load_Logger.lua in that scripts folder.
 3. _(continues below...)_
 
 ### Windows:
 
 1. Navigate to the %localappdata%\ardour9\scripts folder.
-2. Place AudioClipboard.lua in that scripts folder.
+2. Place DSP_Load_Logger.lua in that scripts folder.
 3. _(continues below...)_
 
 ### _Continued steps for all systems:_
