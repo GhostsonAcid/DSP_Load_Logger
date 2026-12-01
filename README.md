@@ -19,7 +19,7 @@ Thus, if you don't want to create a million .tsv files in your project folder, p
 
 ## Installation
 
-Simply [download the script](https://github.com/GhostsonAcid/DSP_Load_Logger_GitHub/blob/main/DSP%20Load%20Logger.lua), and then do the following based on your OS:
+Simply [download the script](https://github.com/GhostsonAcid/DSP_Load_Logger/blob/main/DSP_Load_Logger.lua), and then do the following based on your OS:
 
 ### GNU/Linux:
 
